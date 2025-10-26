@@ -1,0 +1,18 @@
+# ================================
+# Development Dependencies
+# Includes: core + test + lint + dev-only tools
+# Install with: pip install -r requirements-dev.txt
+# ================================
+
+# Install core dependencies
+-r requirements.txt
+
+# Install test dependencies
+-r requirements-test.txt
+
+# Install lint dependencies
+-r requirements-lint.txt
+
+# Development-only tools
+python-dotenv==1.0.0  # Load .env files locally (not needed in Docker)
+

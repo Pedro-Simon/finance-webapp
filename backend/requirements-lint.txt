@@ -1,0 +1,15 @@
+# ================================
+# Code Quality & Linting Tools
+# Used by: make lint, make format
+# ================================
+
+# Code Formatter
+black==24.3.0
+
+# Linter
+flake8==6.0.0
+flake8-docstrings==1.7.0
+
+# Type Checking
+mypy==1.4.0
+sqlalchemy-stubs==0.4
